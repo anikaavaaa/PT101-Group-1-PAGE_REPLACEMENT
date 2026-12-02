@@ -5,7 +5,7 @@ A console-based **Page Replacement Simulator** developed using Python that imple
 
 The program simulates how pages are loaded and replaced in memory frames, tracks page hits and faults, and provides a step-by-step visualization of frame contents. It also allows users to compare the performance of all three algorithms.
 
-The simulator uses a single-file architecture, with all algorithms, input validation, computations, and console interface implemented in `main.py`.
+The simulator uses a modular architecture, with separate Python files for each page replacement algorithm, shared simulation data structures, and the main console interface.
 
 ## Group 1 Members
 
