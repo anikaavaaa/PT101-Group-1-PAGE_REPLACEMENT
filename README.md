@@ -17,8 +17,8 @@ The simulator uses a modular architecture, with separate Python files for each p
 
 ## Documentation & Deliverables
 
-- [User Guide (PDF)](documentation/Group1-User_Guide.md) — Instructions for executing the program, entering inputs, navigating the console menu, and interpreting simulation outputs.
-- [Testing Evidences (PDF)](documentation/Group1-Testing_Evidences.md) — Test cases comparing expected and actual simulation results.
+- [User Guide](documentation/Group1-User_Guide.md) — Instructions for executing the program, entering inputs, navigating the console menu, and interpreting simulation outputs.
+- [Testing Evidences](documentation/Group1-Testing_Evidences.md) — Test cases comparing expected and actual simulation results.
 
 
 ## Repository Structure
